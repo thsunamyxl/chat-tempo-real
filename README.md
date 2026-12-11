@@ -1,4 +1,4 @@
-##Chat em tempo real
+## Chat em tempo real
 
 Projeto da disciplina de Desenvolvimento Voltado à Web III. O professor pediu um chat em tempo real feito com Node.js e WebSocket, onde várias pessoas conversam ao mesmo tempo e as mensagens ficam guardadas em um arquivo JSON.
 
