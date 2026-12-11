@@ -1,0 +1,15 @@
+#chat {
+  height: 400px;
+  overflow-y: auto;
+  background: #eee;
+  padding-top: 10px;
+}
+
+#envio {
+  margin: 0;
+  padding-top: 10px;
+}
+
+#envio .btn {
+  margin-top: 22px;
+}
